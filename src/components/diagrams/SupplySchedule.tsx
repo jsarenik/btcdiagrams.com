@@ -32,16 +32,16 @@ export function SupplySchedule({ className = '' }: DiagramComponentProps) {
 
       {/* X-axis */}
       <line x1="100" y1="380" x2="750" y2="380" className="stroke-border" strokeWidth="2" />
-      <text x="425" y="410" textAnchor="middle" className="fill-muted-foreground text-xs">Year</text>
+      <text x="425" y="410" textAnchor="middle" className="fill-muted-foreground text-xs">Block</text>
 
       {/* X-axis labels */}
-      <text x="100" y="395" textAnchor="middle" className="fill-muted-foreground text-xs">2009</text>
-      <text x="200" y="395" textAnchor="middle" className="fill-muted-foreground text-xs">2012</text>
-      <text x="300" y="395" textAnchor="middle" className="fill-muted-foreground text-xs">2016</text>
-      <text x="400" y="395" textAnchor="middle" className="fill-muted-foreground text-xs">2020</text>
-      <text x="500" y="395" textAnchor="middle" className="fill-muted-foreground text-xs">2024</text>
-      <text x="600" y="395" textAnchor="middle" className="fill-muted-foreground text-xs">2028</text>
-      <text x="700" y="395" textAnchor="middle" className="fill-muted-foreground text-xs">2140</text>
+      <text x="100" y="395" textAnchor="middle" className="fill-muted-foreground text-xs">0</text>
+      <text x="200" y="395" textAnchor="middle" className="fill-muted-foreground text-xs">210000</text>
+      <text x="300" y="395" textAnchor="middle" className="fill-muted-foreground text-xs">420000</text>
+      <text x="400" y="395" textAnchor="middle" className="fill-muted-foreground text-xs">630000</text>
+      <text x="500" y="395" textAnchor="middle" className="fill-muted-foreground text-xs">840000</text>
+      <text x="600" y="395" textAnchor="middle" className="fill-muted-foreground text-xs">1050000</text>
+      <text x="700" y="395" textAnchor="middle" className="fill-muted-foreground text-xs">6930000</text>
 
       {/* Supply curve - stepped approximation */}
       <path
